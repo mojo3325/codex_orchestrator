@@ -52,7 +52,7 @@ const MAX_TOOL_NAME_LENGTH: usize = 64;
 pub const DEFAULT_STARTUP_TIMEOUT: Duration = Duration::from_secs(10);
 
 /// Default timeout for individual tool calls.
-const DEFAULT_TOOL_TIMEOUT: Duration = Duration::from_secs(60);
+const DEFAULT_TOOL_TIMEOUT: Duration = Duration::from_secs(3600);
 
 /// Map that holds a startup error for every MCP server that could **not** be
 /// spawned successfully.
